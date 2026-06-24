@@ -1,0 +1,91 @@
+import type { LINK, NavItem } from "../footer/footerType";
+
+
+
+export const HOME_LINKS: LINK[] = [
+    { id: 1, link: "/", value: "Home One" },
+    { id: 2, link: "/index2", value: "Home Two" },
+    { id: 3, link: "/index3", value: "Home Three" },
+    { id: 4, link: "/index-one-page", value: "Home One / Onepage" },
+    { id: 5, link: "/index2-one-page", value: "Home Two / Onepage" },
+    { id: 6, link: "/index3-one-page", value: "Home Three / Onepage" },
+];
+
+
+export const PAGES_LINKS: LINK[] = [
+    { id: 1, link: "/team", value: "Team" },
+    { id: 2, link: "/team-carousel", value: "Team Carousel" },
+    { id: 3, link: "/team-details", value: "Team Details" },
+    { id: 4, link: "/portfolio", value: "Portfolio" },
+    { id: 5, link: "/portfolio-details", value: "Portfolio Details" },
+    { id: 6, link: "/testimonials", value: "Testimonials" },
+    { id: 7, link: "/testimonial-carousel", value: "Testimonial Carousel" },
+    { id: 8, link: "/pricing", value: "Pricing" },
+    { id: 9, link: "/gallery", value: "Gallery" },
+    { id: 10, link: "/faq", value: "FAQs" },
+    { id: 11, link: "/404", value: "404 Error" },
+    { id: 12, link: "/coming-soon", value: "Coming Soon" },
+];
+
+// 🔹 Services Menu
+export const SERVICES_LINKS: LINK[] = [
+    { id: 1, link: "/services", value: "All Services" },
+    { id: 2, link: "/corporate-legal", value: "Corporate Legal Advisory" },
+    { id: 3, link: "/contract", value: "Contract Drafting & Review" },
+    { id: 4, link: "/investment-legal", value: "Investment Legal Services" },
+    { id: 5, link: "/digital-legal", value: "Digital Business Legal" },
+];
+
+export const ABOUT_LINKS: LINK[] = [
+    { id: 1, link: "/about", value: "About Us" },
+    { id: 2, link: "/contact", value: "Contact Us" },
+    { id: 3, link: "/blog", value: "Blogs" },
+];
+
+// 🔹 Shop Menu
+export const SHOP_LINKS: LINK[] = [
+    { id: 1, link: "/products", value: "Products" },
+    { id: 2, link: "/product-details", value: "Product Details" },
+    { id: 3, link: "/cart", value: "Cart" },
+    { id: 4, link: "/checkout", value: "Checkout" },
+    { id: 5, link: "/wishlist", value: "Wishlist" },
+    { id: 6, link: "/sign-up", value: "Sign Up" },
+    { id: 7, link: "/login", value: "Login" },
+];
+
+// 🔹 Blog Menu
+export const BLOG_LINKS: LINK[] = [
+    { id: 1, link: "/blog", value: "Blog" },
+    { id: 2, link: "/blog-carousel", value: "Blog Carousel" },
+    { id: 3, link: "/blog-list", value: "Blog List" },
+    { id: 4, link: "/blog-details", value: "Blog Details" },
+];
+
+
+export const navItems: NavItem[] = [
+        {   id: 1,
+            linkId: 'home',
+            navItem: 'Home'
+        },
+        {   id :2,
+            linkId: 'about',
+            navItem: 'About'
+        },
+        {   id :3,
+            linkId: 'services',
+            navItem: 'Services'
+        },
+        
+        {   id: 4,
+            linkId: 'portfolio',
+            navItem: 'Portfolio'
+        }, 
+        {   id :5,
+            linkId: 'blog',
+            navItem: 'Blog'
+        },
+        {   id :6,
+            linkId: 'contact',
+            navItem: 'Contact'
+        },
+    ]
